@@ -16,6 +16,7 @@ LeetCode solutions in Python. Each problem lives in its own folder with:
 | 51 | [N-Queens](./51%20-%20N%20-%20Queens/solution.md) | Hard | Backtracking + column/diagonal sets | O(n!) | O(n²) | 9 ms (88.40%) | 19.67 MB (32.80%) |
 | 52 | [N-Queens II](./52%20-%20N%20-%20Queens%20II/solution.md) | Hard | Backtracking + column/diagonal sets | O(n!) | O(n² + S · n²) | 10 ms (28.56%) | 19.66 MB (6.55%) |
 | 167 | [Two Sum II - Input Array Is Sorted](./167%20-%20Two%20Sum%20II/solution.md) | Medium | Two pointers | O(n) | O(1) | — | — |
+| 217 | [Contains Duplicate](./217%20-%20Contains%20Duplicate/solution.md) | Easy | Hash set | O(n) | O(n) | 20 ms (31.55%) | 33.05 MB (51.58%) |
 
 Runtime and memory are from LeetCode submissions. Percentages are the share of submissions beaten. Two Sum II metrics are not recorded yet.
 
@@ -41,7 +42,8 @@ kshitij-leetcode/
 ├── 30 - Substring with concatenation of all words/
 ├── 51 - N - Queens/
 ├── 52 - N - Queens II/
-└── 167 - Two Sum II/
+├── 167 - Two Sum II/
+└── 217 - Contains Duplicate/
 ```
 
 If you find this repo helpful, please give it a star.
