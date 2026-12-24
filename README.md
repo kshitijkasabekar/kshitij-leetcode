@@ -18,12 +18,14 @@ LeetCode solutions in Python. Each problem lives in its own folder with:
 | 128 | [Longest Consecutive Sequence](./128%20-%20Longest%20Consecutive%20Sequence/solution.md) | Medium | Hash set + sequence starts | O(n) | O(n) | 49 ms (71.31%) | 36.53 MB (51.73%) |
 | 167 | [Two Sum II - Input Array Is Sorted](./167%20-%20Two%20Sum%20II/solution.md) | Medium | Two pointers | O(n) | O(1) | — | — |
 | 217 | [Contains Duplicate](./217%20-%20Contains%20Duplicate/solution.md) | Easy | Hash set | O(n) | O(n) | 20 ms (31.55%) | 33.05 MB (51.58%) |
+| 238 | [Product of Array Except Self](./238%20-%20Product%20of%20Array%20Except%20Self/solution.md) | Medium | Prefix and suffix products | O(n) | O(1) | 18 ms (82.32%) | 24.89 MB (96.91%) |
 
 Runtime and memory are from LeetCode submissions. Percentages are the share of submissions beaten. Two Sum II metrics are not recorded yet.
 
 ## Topics Covered
 
 - Array
+- Prefix Sum
 - Hash Table
 - Two Pointers
 - Sliding Window
@@ -45,7 +47,8 @@ kshitij-leetcode/
 ├── 52 - N - Queens II/
 ├── 128 - Longest Consecutive Sequence/
 ├── 167 - Two Sum II/
-└── 217 - Contains Duplicate/
+├── 217 - Contains Duplicate/
+└── 238 - Product of Array Except Self/
 ```
 
 If you find this repo helpful, please give it a star.
